@@ -2,8 +2,11 @@ Welcome to the DungeonDelver wiki!
 
 
 enemy classes
---slime
+
+--slime 
+
 --hypercube
+
 --bossSlime;
 
 hypercube
@@ -13,8 +16,8 @@ equivalent of a turret for now, opens up and while open shoots some shots at the
 
 slime
 {
-follows the player deling damage on collision, then rolling away in an arc
-{
+follows the player dealing damage on collision, then rolling away in an arc
+}
 
 bossSlime
 {
